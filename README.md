@@ -1,16 +1,15 @@
-## Hi there 👋
+# Yo, I'm AnvilNewman 🙌
 
-<!--
-**AnvilNewman/AnvilNewman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend engineer. Just building things.
 
-Here are some ideas to get you started:
+Hi, I'm a data engineer. Thinking about type systems. Enjoys writing TypeScript, React & Node.js. Hindi & Estonian speaker. 📷
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Spoken languages:** Conversational Finnish
+
+**What I'm up to:** Exploring type systems; Learning Haskell and Elixir.
+
+**About me:** Frontend engineer · Python & FastAPI.
+
+**Things I build with:** `JavaScript` · `Scala` · `Kotlin & Android` · `Python & pandas` · `SQL & PostgreSQL` · `TypeScript & Node.js` · `Go & PostgreSQL`
+
+Feel free to reach out if something here resonates.
